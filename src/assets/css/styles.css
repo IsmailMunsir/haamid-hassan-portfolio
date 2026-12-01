@@ -289,3 +289,8 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--bronze-d)}
   .site-header,.nav-toggle,.lightbox{display:none}
   .js .reveal{opacity:1;transform:none}
 }
+
+.services .svc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.2rem}
+.services .svc-top .num{margin-bottom:0}
+.svc-icon{width:34px;height:34px;color:var(--bronze);opacity:.85;transition:transform .3s,opacity .3s}
+.services li:hover .svc-icon{opacity:1;transform:translateY(-2px) scale(1.06)}

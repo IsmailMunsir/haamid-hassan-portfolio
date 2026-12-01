@@ -1,3 +1,4 @@
+import ServiceIcon from "./ServiceIcons";
 import { SERVICES, CLIENTS, PROCESS } from "../data";
 
 export default function Marketing() {
@@ -13,7 +14,7 @@ export default function Marketing() {
         <h3 className="sub-title reveal">Services</h3>
         <ul className="services">
           {SERVICES.map((s, i) => (
-            <li className="reveal" key={s}><span className="num">{String(i + 1).padStart(2, "0")}</span>{s}</li>
+            <li className="reveal" key={s}><div className="svc-top"><span className="num">{String(i + 1).padStart(2, "0")}</span><ServiceIcon index={i} /></div>{s}</li>
           ))}
         </ul>
 
