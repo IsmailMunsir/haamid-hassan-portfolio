@@ -17,6 +17,7 @@ export const NAV = [
   ["marketing", "Marketing"],
   ["projects", "Projects"],
   ["media", "Media"],
+  ["videos", "Videos"],
   ["education", "Education"],
 ];
 

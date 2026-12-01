@@ -4,6 +4,7 @@ import About from "./components/About";
 import Marketing from "./components/Marketing";
 import Projects from "./components/Projects";
 import Media from "./components/Media";
+import Videos from "./components/Videos";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -21,6 +22,7 @@ export default function App() {
         <Marketing />
         <Projects />
         <Media />
+        <Videos />
         <Education />
         <Contact />
       </main>

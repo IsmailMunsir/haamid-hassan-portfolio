@@ -1,3 +1,4 @@
+import gradCeremony from "../assets/img/graduation-ceremony.jpg";
 import { EDUCATION, SKILLS, LEADERSHIP } from "../data";
 
 export default function Education() {
@@ -16,6 +17,11 @@ export default function Education() {
             </li>
           ))}
         </ul>
+
+        <figure className="grad-photo reveal">
+          <img src={gradCeremony} alt="Haamid Hassan receiving his degree at the Oxford College of Business Graduation Ceremony 2026" loading="lazy" width="1600" height="1280" />
+          <figcaption>Oxford College of Business Graduation Ceremony 2026 &middot; BSc (Hons) Business with Entrepreneurship, Anglia Ruskin University</figcaption>
+        </figure>
 
         <div className="two-col">
           <div className="reveal">
