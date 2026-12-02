@@ -10,7 +10,7 @@ const logoFor = (slug) => {
 const CLIENTS = [
   {
     meta: "Sri Lanka  ·  2025 – Present",
-    name: "Viveka Hotel", slug: "viveka-hotel", mark: "V",
+    name: "Viveka Hotel", slug: "viveka-hotel", mark: "V", bg: "#021d0c",
     role: "Freelance Marketing & Brand Management",
     text: "Brand communication, social media content, promotional campaigns and creative direction.",
     links: [],
@@ -24,7 +24,7 @@ const CLIENTS = [
   },
   {
     meta: "Australia  ·  Remote",
-    name: "Lawfinity Consultants", slug: "lawfinity", light: true,
+    name: "Lawfinity Consultants", slug: "lawfinity", bg: "#ffffff",
     role: "Digital Marketing",
     text: "Digital marketing and social media campaigns, content planning, copywriting, reporting and administrative coordination.",
     links: [
@@ -34,14 +34,14 @@ const CLIENTS = [
   },
   {
     meta: "Sri Lanka",
-    name: "APSS International", slug: "apss-international", mark: "APSS",
+    name: "APSS International", slug: "apss-international", mark: "APSS", bg: "#ffffff",
     role: "Marketing Campaign Development",
     text: "Campaigns and promotional content for City & Guilds engineering qualification examination opportunities.",
     links: [["Instagram", "https://www.instagram.com/apss.international/"]],
   },
   {
     meta: "Sri Lanka",
-    name: "The Fifth Frame", slug: "the-fifth-frame", mark: "TFF",
+    name: "The Fifth Frame", slug: "the-fifth-frame", mark: "TFF", bg: "#173157",
     role: "Creative & Concept Director",
     text: "Creative direction and concept development for corporate shoots, fashion shoots, brand films and short films.",
     links: [["Instagram", "https://www.instagram.com/thefifthframe.co/"]],
@@ -55,7 +55,7 @@ export default function Clients() {
         const logo = logoFor(c.slug);
         return (
           <article className="client reveal" key={c.name}>
-            <div className={"client-logo" + (logo && c.light ? " has-logo" : "")}>
+            <div className="client-logo" style={logo && c.bg ? { background: c.bg, borderColor: c.bg } : undefined}>
               {logo ? (
                 <img src={logo} alt={`${c.name} logo`} loading="lazy" />
               ) : (
