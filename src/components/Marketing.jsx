@@ -1,3 +1,4 @@
+import Clients from "./Clients";
 import ServiceThumb from "./ServiceThumb";
 import { SERVICES, CLIENTS, PROCESS } from "../data";
 
@@ -19,16 +20,7 @@ export default function Marketing() {
         </ul>
 
         <h3 className="sub-title reveal">Client &amp; project experience</h3>
-        <div className="clients">
-          {CLIENTS.map((c) => (
-            <article className="client reveal" key={c.name}>
-              <p className="client-meta">{c.meta}</p>
-              <h4>{c.name}</h4>
-              <p className="client-role">{c.role}</p>
-              <p>{c.text}</p>
-            </article>
-          ))}
-        </div>
+        <Clients />
 
         <h3 className="sub-title reveal">How I work</h3>
         <ol className="process">

@@ -337,3 +337,16 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--bronze-d)}
 .svc-thumb{width:96px;height:96px;border:0;background:none;overflow:visible;margin:-.6rem -.7rem 0 0}
 .svc-thumb img{object-fit:contain}
 .services li:hover .svc-thumb img{transform:scale(1.06)}
+/* Client logos and links */
+.clients{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.clients .client{flex:0 0 calc((100% - 40px) / 3);display:flex;flex-direction:column}
+.client-logo{height:112px;padding:14px 18px;margin-bottom:1.3rem;display:flex;align-items:center;justify-content:center;border:1px solid var(--line-ink);background:var(--ink)}
+.client-logo.has-logo{background:#fff;border-color:#fff;padding:10px 16px}
+.client-logo img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.client-mark{font-family:var(--serif);font-size:2rem;letter-spacing:.12em;color:var(--bronze)}
+.client-text{font-size:.92rem;color:var(--on-ink-soft)}
+.client-links{margin-top:auto;padding-top:1.1rem;display:flex;gap:1.2rem;flex-wrap:wrap}
+.client-links a{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--bronze);text-decoration:none;border-bottom:1px solid transparent}
+.client-links a:hover,.client-links a:focus-visible{border-bottom-color:var(--bronze)}
+@media (max-width:980px){.clients .client{flex-basis:calc((100% - 20px) / 2)}}
+@media (max-width:620px){.clients .client{flex-basis:100%}}
