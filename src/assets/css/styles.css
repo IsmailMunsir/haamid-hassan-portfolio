@@ -353,3 +353,7 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--bronze-d)}
 /* Client logo plates keep their own background colour */
 .client-logo{height:150px;padding:12px}
 .client-logo img{height:100%;width:auto;max-width:100%;object-fit:contain}
+/* Four clients: one row on desktop */
+.clients .client{flex-basis:calc((100% - 60px) / 4)}
+@media (max-width:1100px){.clients .client{flex-basis:calc((100% - 20px) / 2)}}
+@media (max-width:620px){.clients .client{flex-basis:100%}}

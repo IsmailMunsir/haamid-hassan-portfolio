@@ -1,5 +1,5 @@
 // Logos: any file saved in src/assets/img/clients/ named after the client
-// (viveka-hotel.png, vireka-group.png, apss-international.png ...) is picked up automatically.
+// (viveka-hotel.png, apss-international.png ...) is picked up automatically.
 const FILES = import.meta.glob("../assets/img/clients/*.{png,jpg,jpeg,svg,webp}", { eager: true, import: "default" });
 
 const logoFor = (slug) => {
@@ -13,13 +13,6 @@ const CLIENTS = [
     name: "Viveka Hotel", slug: "viveka-hotel", mark: "V", bg: "#021d0c",
     role: "Freelance Marketing & Brand Management",
     text: "Brand communication, social media content, promotional campaigns and creative direction.",
-    links: [],
-  },
-  {
-    meta: "London, UK  ·  2025 – Present",
-    name: "Vireka Group", slug: "vireka-group", mark: "VG",
-    role: "Freelance Marketing & Brand Management",
-    text: "Digital marketing and brand communication.",
     links: [],
   },
   {
