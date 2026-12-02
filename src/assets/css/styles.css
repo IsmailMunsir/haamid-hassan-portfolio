@@ -317,3 +317,10 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--bronze-d)}
 .grad-photo{margin:2.5rem 0 0}
 .grad-photo img{display:block;width:100%;height:auto}
 .grad-photo figcaption{margin-top:.8rem;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-soft)}
+/* Service card photos */
+.services li{padding:0 0 1.9rem;overflow:hidden}
+.services li .num{margin:1.3rem 1.5rem .8rem}
+.svc-title{display:block;padding:0 1.5rem}
+.svc-img{display:block;aspect-ratio:16/9;overflow:hidden;background:#0c0b0a;border-bottom:1px solid var(--line-ink)}
+.svc-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.services li:hover .svc-img img{transform:scale(1.05)}
