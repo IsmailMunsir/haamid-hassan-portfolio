@@ -1,4 +1,4 @@
-import ServiceImage from "./ServiceImage";
+import ServiceThumb from "./ServiceThumb";
 import { SERVICES, CLIENTS, PROCESS } from "../data";
 
 export default function Marketing() {
@@ -14,7 +14,7 @@ export default function Marketing() {
         <h3 className="sub-title reveal">Services</h3>
         <ul className="services">
           {SERVICES.map((s, i) => (
-            <li className="reveal" key={s}><ServiceImage index={i} /><span className="num">{String(i + 1).padStart(2, "0")}</span><span className="svc-title">{s}</span></li>
+            <li className="reveal" key={s}><div className="svc-top"><span className="num">{String(i + 1).padStart(2, "0")}</span><ServiceThumb index={i} /></div>{s}</li>
           ))}
         </ul>
 
